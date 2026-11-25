@@ -339,7 +339,7 @@
       cssVar: '--v-hops',
       color: '#b3ea86',
       url: 'https://www.milb.com/hillsboro/schedule',
-      icon: 'marks/venues/milb.com.png',
+      icon: 'marks/venues/hillsboro.svg',
       alias: /hops ballpark|ron tonkin field|hillsboro ballpark/i,
     },
   };
