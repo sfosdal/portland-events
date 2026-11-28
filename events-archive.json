@@ -4562,6 +4562,122 @@
    "time": "20:00",
    "url": "https://ilaniresort.com/events-and-promotions/schedule-of-events/cowlitz-ballroom/the-grand-celebration-1126/",
    "type": "concert"
+  },
+  {
+   "venue": "Alberta Rose Theatre",
+   "title": "Red Light Romeos’ Yachtsgiving – A Yacht Rock Extravaganza",
+   "date": "2026-11-27",
+   "time": "",
+   "url": "https://albertarosetheatre.com/event/red-light-romeos-yachtsgiving-a-yacht-rock-extravaganza/alberta-rose-theatre/portland-oregon/",
+   "type": "concert"
+  },
+  {
+   "venue": "McMenamins Edgefield",
+   "title": "The Nightcap Before Christmas Pop-up Bars",
+   "date": "2026-11-27",
+   "time": "",
+   "url": "https://www.mcmenamins.com/events/280340-the-nightcap-before-christmas-pop-up-bars",
+   "type": "concert"
+  },
+  {
+   "venue": "Newmark Theatre",
+   "title": "A Christmas Celebration: Portland Choir & Orchestra with Nathan Pacheco",
+   "date": "2026-11-27",
+   "time": "",
+   "url": "https://www.portland5.com/event/christmas-celebration-portland-choir-orchestra-nathan-pacheco",
+   "type": "arts"
+  },
+  {
+   "venue": "Hawthorne Theatre",
+   "title": "DJ Raphi",
+   "date": "2026-11-27",
+   "time": "12:00",
+   "url": "https://hawthornetheatre.com/event/dj-raphi/hawthorne-theatre/portland-oregon/",
+   "type": "concert"
+  },
+  {
+   "venue": "Moda Center",
+   "title": "Portland Trail Blazers vs. Golden State Warriors",
+   "date": "2026-11-27",
+   "time": "18:30:00",
+   "url": "https://www.ticketmaster.com/portland-trail-blazers-vs-golden-state-portland-oregon-11-27-2026/event/0F0065049CDA8ECC",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "KUNP 16",
+     "BlazerVision"
+    ]
+   },
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-11-23T00:56:31.892Z",
+    "from": 73.81
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Hawthorne Theatre",
+   "title": "Bodysnatcher: Hell Is Here, Hell Is Home Tour",
+   "date": "2026-11-27",
+   "time": "19:00",
+   "url": "https://hawthornetheatre.com/event/bodysnatcher-hell-is-here-hell-is-home-tour/hawthorne-theatre/portland-oregon/",
+   "type": "concert"
+  },
+  {
+   "venue": "McMenamins Edgefield",
+   "title": "The Pete Krebs Trio",
+   "date": "2026-11-27",
+   "time": "19:00",
+   "url": "https://www.mcmenamins.com/events/279215-the-pete-krebs-trio",
+   "type": "concert"
+  },
+  {
+   "venue": "Crystal Ballroom",
+   "title": "Decadent 80s Dance Party",
+   "date": "2026-11-27",
+   "time": "20:00",
+   "url": "https://www.crystalballroompdx.com/events/278681-decadent-80s-dance-party/",
+   "type": "concert"
+  },
+  {
+   "venue": "Alberta Rose Theatre",
+   "title": "Red Light Romeos’ Yachtsgiving – A Yacht Rock Extravaganza",
+   "date": "2026-11-27",
+   "time": "20:00",
+   "url": "https://albertarosetheatre.com/event/red-light-romeos-yachtsgiving-a-yacht-rock-extravaganza/alberta-rose-theatre/portland-oregon/",
+   "type": "concert"
+  },
+  {
+   "venue": "Star Theater",
+   "title": "Water & Power: a Night Carnival of climate apocalypse",
+   "date": "2026-11-27",
+   "time": "20:00:00",
+   "url": "https://www.ticketweb.com/event/water-power-a-night-star-theater-tickets/14412174",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-26T16:07:26.795Z",
+    "from": 30.36
+   }
+  },
+  {
+   "venue": "Veterans Memorial Coliseum",
+   "title": "Ramon Ayala - Historia De Un Final",
+   "date": "2026-11-27",
+   "time": "20:30:00",
+   "url": "https://www.ticketmaster.com/ramon-ayala-historia-de-un-final-portland-oregon-11-27-2026/event/0F00647992B669FF",
+   "type": "concert",
+   "status": "cancelled",
+   "statusSince": "2026-11-17T20:19:56.308Z"
+  },
+  {
+   "venue": "Mississippi Studios",
+   "title": "Grand Royale – Beastie Boys Tribute",
+   "date": "2026-11-27",
+   "time": "21:00",
+   "url": "https://www.etix.com/ticket/p/35054633/grand-royale-beastie-boys-tribute-portland-mississippi-studios",
+   "type": "concert"
   }
  ]
 }
