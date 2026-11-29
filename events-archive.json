@@ -4678,6 +4678,180 @@
    "time": "21:00",
    "url": "https://www.etix.com/ticket/p/35054633/grand-royale-beastie-boys-tribute-portland-mississippi-studios",
    "type": "concert"
+  },
+  {
+   "venue": "Wonder Ballroom",
+   "title": "J-Fell & Nite Wave present: The Cure, Depeche Mode & New Order Tribute Night",
+   "date": "2026-11-28",
+   "time": "",
+   "url": "https://wonderballroom.com/event/j-fell-nite-wave-present-the-cure-depeche-mode-new-order-tribute-night/wonder-ballroom/portland-oregon/",
+   "type": "concert"
+  },
+  {
+   "venue": "McMenamins Edgefield",
+   "title": "The Nightcap Before Christmas Pop-up Bars",
+   "date": "2026-11-28",
+   "time": "",
+   "url": "https://www.mcmenamins.com/events/280434-the-nightcap-before-christmas-pop-up-bars",
+   "type": "concert"
+  },
+  {
+   "venue": "Arlene Schnitzer Concert Hall",
+   "title": "Music of Hans Zimmer",
+   "date": "2026-11-28",
+   "time": "",
+   "url": "https://www.portland5.com/event/music-hans-zimmer",
+   "type": "arts"
+  },
+  {
+   "venue": "Crystal Ballroom",
+   "title": "Inaugural Holiday Bazaar Brewfest",
+   "date": "2026-11-28",
+   "time": "13:00",
+   "url": "https://www.crystalballroompdx.com/events/278692-inaugural-holiday-bazaar-brewfest/",
+   "type": "concert"
+  },
+  {
+   "venue": "Moda Center",
+   "title": "Trans-Siberian Orchestra - The Ghosts Of Christmas Eve",
+   "date": "2026-11-28",
+   "time": "15:30:00",
+   "url": "https://www.ticketmaster.com/transsiberian-orchestra-the-ghosts-of-christmas-portland-oregon-11-28-2026/event/0F00650BD3A8B790",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-25T00:19:00.522Z",
+    "from": 64
+   }
+  },
+  {
+   "venue": "Veterans Memorial Coliseum",
+   "title": "Portland Winterhawks vs Everett Silvertips",
+   "date": "2026-11-28",
+   "time": "18:00:00",
+   "url": "https://www.ticketmaster.com/portland-winterhawks-vs-everett-silvertips-portland-oregon-11-28-2026/event/0F0064FB99017369",
+   "type": "sports",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-11-25T00:19:20.713Z",
+    "from": 40.78
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "McMenamins Edgefield",
+   "title": "Trivia with TJ",
+   "date": "2026-11-28",
+   "time": "19:00",
+   "url": "https://www.mcmenamins.com/events/279133-trivia-with-tj",
+   "type": "concert"
+  },
+  {
+   "venue": "McMenamins Edgefield",
+   "title": "Bodacious Live",
+   "date": "2026-11-28",
+   "time": "19:00",
+   "url": "https://www.mcmenamins.com/events/279430-bodacious-live",
+   "type": "concert"
+  },
+  {
+   "venue": "McMenamins Edgefield",
+   "title": "Jump at the Sun",
+   "date": "2026-11-28",
+   "time": "19:00",
+   "url": "https://www.mcmenamins.com/events/279216-jump-at-the-sun",
+   "type": "concert"
+  },
+  {
+   "venue": "Roseland Theater",
+   "title": "The Amity Affliction w/ blessthefall",
+   "date": "2026-11-28",
+   "time": "19:00:00",
+   "url": "http://roselandpdx.com/",
+   "type": "concert"
+  },
+  {
+   "venue": "Providence Park",
+   "title": "FC Dallas at Portland Timbers: Western Conference Round One (Home Game 1)",
+   "date": "2026-11-28",
+   "time": "19:30:00",
+   "url": "https://www.timbers.com/schedule/",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "FS1"
+    ]
+   }
+  },
+  {
+   "venue": "Arlene Schnitzer Concert Hall",
+   "title": "Oregon Symphony presents Music of Hans Zimmer",
+   "date": "2026-11-28",
+   "time": "19:30:00",
+   "url": "https://www.portland5.com",
+   "type": "concert"
+  },
+  {
+   "venue": "Wonder Ballroom",
+   "title": "J-Fell & Nite Wave present: The Cure, Depeche Mode & New Order Tribute Night",
+   "date": "2026-11-28",
+   "time": "20:00",
+   "url": "https://wonderballroom.com/event/j-fell-nite-wave-present-the-cure-depeche-mode-new-order-tribute-night/wonder-ballroom/portland-oregon/",
+   "type": "concert"
+  },
+  {
+   "venue": "Hawthorne Theatre",
+   "title": "Ladrones “Arriba La L” USA 2026 Tour",
+   "date": "2026-11-28",
+   "time": "20:00",
+   "url": "https://hawthornetheatre.com/event/ladrones-arriba-la-l-usa-2026-tour/hawthorne-theatre/portland-oregon/",
+   "type": "concert"
+  },
+  {
+   "venue": "Mississippi Studios",
+   "title": "Tony Furtado Band 15th Annual Post-Thanksgiving Bash",
+   "date": "2026-11-28",
+   "time": "20:00",
+   "url": "https://www.etix.com/ticket/p/47269957/tony-furtado-band-15th-annual-postthanksgiving-bash-portland-mississippi-studios",
+   "type": "concert"
+  },
+  {
+   "venue": "Polaris Hall",
+   "title": "Sap",
+   "date": "2026-11-28",
+   "time": "20:00",
+   "url": "https://www.etix.com/ticket/p/90939965",
+   "type": "concert"
+  },
+  {
+   "venue": "Moda Center",
+   "title": "Trans-Siberian Orchestra - The Ghosts Of Christmas Eve",
+   "date": "2026-11-28",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/transsiberian-orchestra-the-ghosts-of-christmas-portland-oregon-11-28-2026/event/0F00650BD3ABB798",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-25T00:19:40.722Z",
+    "from": 59
+   }
+  },
+  {
+   "venue": "Star Theater",
+   "title": "Queen Mother with Kiss Me Kiss Me Kiss Me",
+   "date": "2026-11-28",
+   "time": "21:00:00",
+   "url": "https://www.ticketweb.com/event/queen-mother-with-kiss-me-star-theater-tickets/14287874",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-26T16:07:45.267Z",
+    "from": 30.36
+   }
   }
  ]
 }
