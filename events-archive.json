@@ -4852,6 +4852,82 @@
     "checked": "2026-11-26T16:07:45.267Z",
     "from": 30.36
    }
+  },
+  {
+   "venue": "Wonder Ballroom",
+   "title": "Jalen Ngonda: Doctrine of Love Tour",
+   "date": "2026-11-29",
+   "time": "",
+   "url": "https://wonderballroom.com/event/jalen-ngonda-doctrine-of-love-tour/wonder-ballroom/portland-oregon/",
+   "type": "concert"
+  },
+  {
+   "venue": "McMenamins Edgefield",
+   "title": "The Nightcap Before Christmas Pop-up Bars",
+   "date": "2026-11-29",
+   "time": "",
+   "url": "https://www.mcmenamins.com/events/280433-the-nightcap-before-christmas-pop-up-bars",
+   "type": "concert"
+  },
+  {
+   "venue": "Arlene Schnitzer Concert Hall",
+   "title": "Oregon Symphony presents Music of Hans Zimmer",
+   "date": "2026-11-29",
+   "time": "14:00:00",
+   "url": "https://www.portland5.com",
+   "type": "concert"
+  },
+  {
+   "venue": "Moda Center",
+   "title": "Portland Trail Blazers vs. New Orleans Pelicans",
+   "date": "2026-11-29",
+   "time": "15:00:00",
+   "url": "https://www.ticketmaster.com/portland-trail-blazers-vs-new-orleans-portland-oregon-11-29-2026/event/0F0065049CDF8ED2",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "BlazerVision"
+    ]
+   },
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-11-25T00:31:58.869Z",
+    "from": 27
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Aladdin Theater",
+   "title": "Marc Maron: Yammering into the Void Tour (Early Show)",
+   "date": "2026-11-29",
+   "time": "16:00:00",
+   "url": "https://www.aladdin-theater.com/",
+   "type": "arts"
+  },
+  {
+   "venue": "McMenamins Edgefield",
+   "title": "Erin Corzine",
+   "date": "2026-11-29",
+   "time": "19:00",
+   "url": "https://www.mcmenamins.com/events/279217-erin-corzine",
+   "type": "concert"
+  },
+  {
+   "venue": "Wonder Ballroom",
+   "title": "Jalen Ngonda: Doctrine of Love Tour",
+   "date": "2026-11-29",
+   "time": "20:00",
+   "url": "https://wonderballroom.com/event/jalen-ngonda-doctrine-of-love-tour/wonder-ballroom/portland-oregon/",
+   "type": "concert"
+  },
+  {
+   "venue": "Revolution Hall",
+   "title": "Pink Martini",
+   "date": "2026-11-29",
+   "time": "20:00:00",
+   "url": "https://www.revolutionhall.com/",
+   "type": "concert"
   }
  ]
 }
