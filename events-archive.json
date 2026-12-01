@@ -4928,6 +4928,38 @@
    "time": "20:00:00",
    "url": "https://www.revolutionhall.com/",
    "type": "concert"
+  },
+  {
+   "venue": "McMenamins Edgefield",
+   "title": "The Nightcap Before Christmas Pop-up Bars",
+   "date": "2026-11-30",
+   "time": "",
+   "url": "https://www.mcmenamins.com/events/280440-the-nightcap-before-christmas-pop-up-bars",
+   "type": "concert"
+  },
+  {
+   "venue": "McMenamins Edgefield",
+   "title": "Kris Deelane Full Moon Celebration Series",
+   "date": "2026-11-30",
+   "time": "19:00",
+   "url": "https://www.mcmenamins.com/events/279218-kris-deelane-full-moon-celebration-series",
+   "type": "concert"
+  },
+  {
+   "venue": "Newmark Theatre",
+   "title": "Jake Shimabukuro",
+   "date": "2026-11-30",
+   "time": "19:00:00",
+   "url": "https://www.portland5.com/newmark-theatre",
+   "type": "concert"
+  },
+  {
+   "venue": "Polaris Hall",
+   "title": "The Kilans - Could You Keep It Dark? Tour",
+   "date": "2026-11-30",
+   "time": "20:00",
+   "url": "https://www.etix.com/ticket/p/90086202",
+   "type": "concert"
   }
  ]
 }
