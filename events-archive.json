@@ -4960,6 +4960,60 @@
    "time": "20:00",
    "url": "https://www.etix.com/ticket/p/90086202",
    "type": "concert"
+  },
+  {
+   "venue": "McMenamins Edgefield",
+   "title": "The Nightcap Before Christmas Pop-up Bars",
+   "date": "2026-12-01",
+   "time": "",
+   "url": "https://www.mcmenamins.com/events/280435-the-nightcap-before-christmas-pop-up-bars",
+   "type": "concert"
+  },
+  {
+   "venue": "McMenamins Edgefield",
+   "title": "Tiffany Bird",
+   "date": "2026-12-01",
+   "time": "19:00",
+   "url": "https://www.mcmenamins.com/events/279750-tiffany-bird",
+   "type": "concert"
+  },
+  {
+   "venue": "Hawthorne Theatre",
+   "title": "Amorphis & Insomnium",
+   "date": "2026-12-01",
+   "time": "19:30",
+   "url": "https://hawthornetheatre.com/event/amorphis-insomnium/hawthorne-theatre/portland-oregon/",
+   "type": "concert"
+  },
+  {
+   "venue": "Moda Center",
+   "title": "Portland Trail Blazers vs. Minnesota Timberwolves",
+   "date": "2026-12-01",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/portland-trail-blazers-vs-minnesota-timberwolves-portland-oregon-12-01-2026/event/0F0065049CE58EE3",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "NBC",
+     "KUNP 16",
+     "BlazerVision"
+    ]
+   },
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-02T00:32:03.070Z",
+    "from": 17
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Aladdin Theater",
+   "title": "A John Waters Christmas",
+   "date": "2026-12-01",
+   "time": "20:00:00",
+   "url": "https://www.aladdin-theater.com/",
+   "type": "arts"
   }
  ]
 }
