@@ -5014,6 +5014,46 @@
    "time": "20:00:00",
    "url": "https://www.aladdin-theater.com/",
    "type": "arts"
+  },
+  {
+   "venue": "McMenamins Edgefield",
+   "title": "The Nightcap Before Christmas Pop-up Bars",
+   "date": "2026-12-02",
+   "time": "",
+   "url": "https://www.mcmenamins.com/events/280445-the-nightcap-before-christmas-pop-up-bars",
+   "type": "concert"
+  },
+  {
+   "venue": "McMenamins Edgefield",
+   "title": "Ben Larsen",
+   "date": "2026-12-02",
+   "time": "19:00",
+   "url": "https://www.mcmenamins.com/events/279751-ben-larsen",
+   "type": "concert"
+  },
+  {
+   "venue": "Newmark Theatre",
+   "title": "The Bill Simmons Podcast LIVE!",
+   "date": "2026-12-02",
+   "time": "19:30",
+   "url": "https://www.portland5.com/event/bill-simmons-podcast-live",
+   "type": "arts"
+  },
+  {
+   "venue": "Arlene Schnitzer Concert Hall",
+   "title": "John Craigie with the Oregon Symphony",
+   "date": "2026-12-02",
+   "time": "19:30:00",
+   "url": "https://www.portland5.com",
+   "type": "concert"
+  },
+  {
+   "venue": "Polaris Hall",
+   "title": "Thoughts on Bowling",
+   "date": "2026-12-02",
+   "time": "20:00",
+   "url": "https://www.etix.com/ticket/p/64205006",
+   "type": "concert"
   }
  ]
 }
