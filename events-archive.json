@@ -5054,6 +5054,68 @@
    "time": "20:00",
    "url": "https://www.etix.com/ticket/p/64205006",
    "type": "concert"
+  },
+  {
+   "venue": "McMenamins Edgefield",
+   "title": "The Nightcap Before Christmas Pop-up Bars",
+   "date": "2026-12-03",
+   "time": "",
+   "url": "https://www.mcmenamins.com/events/280432-the-nightcap-before-christmas-pop-up-bars",
+   "type": "concert"
+  },
+  {
+   "venue": "McMenamins Edgefield",
+   "title": "Kendall Lujan",
+   "date": "2026-12-03",
+   "time": "19:00",
+   "url": "https://www.mcmenamins.com/events/279752-kendall-lujan",
+   "type": "concert"
+  },
+  {
+   "venue": "Moda Center",
+   "title": "Portland Trail Blazers vs. Utah Jazz",
+   "date": "2026-12-03",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/portland-trail-blazers-vs-utah-jazz-portland-oregon-12-03-2026/event/0F0065049CEE8EF8",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "KUNP 16",
+     "BlazerVision"
+    ]
+   }
+  },
+  {
+   "venue": "Hawthorne Theatre",
+   "title": "Matt Hansen – The Orchid Tour",
+   "date": "2026-12-03",
+   "time": "20:00",
+   "url": "https://hawthornetheatre.com/event/matt-hansen-the-orchid-tour/hawthorne-theatre/portland-oregon/",
+   "type": "concert"
+  },
+  {
+   "venue": "Hawthorne Theatre",
+   "title": "Matt Hansen – The Orchid Tour – Soundcheck Experience Upgrade (Entry Ticket Not Included)",
+   "date": "2026-12-03",
+   "time": "20:00",
+   "url": "https://hawthornetheatre.com/event/matt-hansen-the-orchid-tour-soundcheck-experience-upgrade-entry-ticket-not-included/hawthorne-theatre/portland-oregon/",
+   "type": "concert"
+  },
+  {
+   "venue": "Polaris Hall",
+   "title": "Fat, Evil Children",
+   "date": "2026-12-03",
+   "time": "20:00",
+   "url": "https://www.etix.com/ticket/p/61233706",
+   "type": "concert"
+  },
+  {
+   "venue": "Crystal Ballroom",
+   "title": "Dirty Heads",
+   "date": "2026-12-03",
+   "time": "20:00:00",
+   "url": "https://www.crystalballroompdx.com/",
+   "type": "concert"
   }
  ]
 }
