@@ -5212,6 +5212,199 @@
    "time": "21:00",
    "url": "https://www.etix.com/ticket/p/56106710/sold-outbuck-meek-portland-mississippi-studios",
    "type": "concert"
+  },
+  {
+   "venue": "Wonder Ballroom",
+   "title": "feeble little horse – bitknot tour",
+   "date": "2026-12-05",
+   "time": "",
+   "url": "https://wonderballroom.com/event/feeble-little-horse-bitknot-tour/wonder-ballroom/portland-oregon/",
+   "type": "concert"
+  },
+  {
+   "venue": "McMenamins Edgefield",
+   "title": "The Nightcap Before Christmas Pop-up Bars",
+   "date": "2026-12-05",
+   "time": "",
+   "url": "https://www.mcmenamins.com/events/280430-the-nightcap-before-christmas-pop-up-bars",
+   "type": "concert"
+  },
+  {
+   "venue": "Keller Auditorium",
+   "title": "George Balanchine’s The Nutcracker®",
+   "date": "2026-12-05",
+   "time": "",
+   "url": "https://www.portland5.com/event/george-balanchines-nutcrackerr",
+   "type": "arts"
+  },
+  {
+   "venue": "Arlene Schnitzer Concert Hall",
+   "title": "Gospel Christmas",
+   "date": "2026-12-05",
+   "time": "",
+   "url": "https://www.portland5.com/event/gospel-christmas",
+   "type": "arts"
+  },
+  {
+   "venue": "Mississippi Studios",
+   "title": "School of Rock Portland - Fall 2026 Mid-Season Preview (Free Event)",
+   "date": "2026-12-05",
+   "time": "11:30",
+   "url": "https://www.etix.com/ticket/p/97374107/school-of-rock-portland-fall-2026-midseason-preview-free-event-portland-mississippi-studios",
+   "type": "concert"
+  },
+  {
+   "venue": "Keller Auditorium",
+   "title": "Oregon Ballet w/ George Balanchine's The Nutcracker",
+   "date": "2026-12-05",
+   "time": "14:00:00",
+   "url": "https://www.portland5.com/keller-auditorium",
+   "type": "arts"
+  },
+  {
+   "venue": "Keller Auditorium",
+   "title": "George Balanchine's The Nutcracker w/ Oregon Ballet Theatre Orchestra",
+   "date": "2026-12-05",
+   "time": "14:00:00",
+   "url": "https://www.portland5.com/keller-auditorium",
+   "type": "arts"
+  },
+  {
+   "venue": "The Hangar at Oaks Park",
+   "title": "Rose v Rat",
+   "date": "2026-12-05",
+   "time": "18:00",
+   "url": "https://www.rollerderbytickets.com/events/188004284/rose-v-rat",
+   "type": "sports"
+  },
+  {
+   "venue": "Veterans Memorial Coliseum",
+   "title": "Portland Winterhawks vs Victoria Royals",
+   "date": "2026-12-05",
+   "time": "18:00:00",
+   "url": "https://www.ticketmaster.com/portland-winterhawks-vs-victoria-royals-portland-oregon-12-05-2026/event/0F0064FB990B737F",
+   "type": "sports",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-02T01:16:55.305Z",
+    "from": 32.62
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "McMenamins Edgefield",
+   "title": "Water",
+   "date": "2026-12-05",
+   "time": "19:00",
+   "url": "https://www.mcmenamins.com/events/279754-water",
+   "type": "concert"
+  },
+  {
+   "venue": "Siren Theater",
+   "title": "Laurie Kilmartin",
+   "date": "2026-12-05",
+   "time": "19:00",
+   "url": "https://www.merctickets.com/events/188941029/laurie-kilmartin",
+   "type": "arts"
+  },
+  {
+   "venue": "Moda Center",
+   "title": "Portland Trail Blazers vs Memphis Grizzlies (NBA Cup Quarterfinals)",
+   "date": "2026-12-05",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/portland-trail-blazers-vs-memphis-grizzlies-portland-oregon-12-05-2026/event/0F0065049CF38F07",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "Prime Video"
+    ]
+   },
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-11-29T20:44:14.420Z",
+    "from": 25
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Roseland Theater",
+   "title": "Frankie and the Witch Fingers",
+   "date": "2026-12-05",
+   "time": "19:00:00",
+   "url": "http://roselandpdx.com/",
+   "type": "concert"
+  },
+  {
+   "venue": "Keller Auditorium",
+   "title": "Oregon Ballet w/ George Balanchine's The Nutcracker",
+   "date": "2026-12-05",
+   "time": "19:30:00",
+   "url": "https://www.portland5.com/keller-auditorium",
+   "type": "arts"
+  },
+  {
+   "venue": "Keller Auditorium",
+   "title": "George Balanchine's The Nutcracker w/ Oregon Ballet Theatre Orchestra",
+   "date": "2026-12-05",
+   "time": "19:30:00",
+   "url": "https://www.portland5.com/keller-auditorium",
+   "type": "arts"
+  },
+  {
+   "venue": "Arlene Schnitzer Concert Hall",
+   "title": "Oregon Symphony presents Gospel Christmas",
+   "date": "2026-12-05",
+   "time": "19:30:00",
+   "url": "https://www.portland5.com",
+   "type": "concert"
+  },
+  {
+   "venue": "Wonder Ballroom",
+   "title": "feeble little horse – bitknot tour",
+   "date": "2026-12-05",
+   "time": "20:00",
+   "url": "https://wonderballroom.com/event/feeble-little-horse-bitknot-tour/wonder-ballroom/portland-oregon/",
+   "type": "concert"
+  },
+  {
+   "venue": "Hawthorne Theatre",
+   "title": "How The Grouch Stole Christmas Tour: The Grouch & Eligh ft. AmpLive with Special Guest Brother Ali",
+   "date": "2026-12-05",
+   "time": "20:00",
+   "url": "https://hawthornetheatre.com/event/how-the-grouch-stole-christmas-tour-the-grouch-eligh-ft-amplive-with-special-guest-brother-ali/hawthorne-theatre/portland-oregon/",
+   "type": "concert"
+  },
+  {
+   "venue": "Aladdin Theater",
+   "title": "Matt Rogers: This Time It's *Really* Christmas Tour",
+   "date": "2026-12-05",
+   "time": "20:00:00",
+   "url": "https://www.etix.com/ticket/p/80307484/matt-rogersthis-time-its-reallychristmas-tour-portland-aladdin-theater",
+   "type": "arts"
+  },
+  {
+   "venue": "Mississippi Studios",
+   "title": "El Vez",
+   "date": "2026-12-05",
+   "time": "21:00",
+   "url": "https://www.etix.com/ticket/p/41549327/el-vez-portland-mississippi-studios",
+   "type": "concert"
+  },
+  {
+   "venue": "Star Theater",
+   "title": "greaterkind & Arietta Ward play Earth, Wind & Fire",
+   "date": "2026-12-05",
+   "time": "21:00:00",
+   "url": "https://www.ticketweb.com/event/greaterkind-arietta-ward-play-star-theater-tickets/15059153",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-04T22:55:40.798Z",
+    "from": 12.88
+   }
   }
  ]
 }
