@@ -5405,6 +5405,161 @@
     "checked": "2026-12-04T22:55:40.798Z",
     "from": 12.88
    }
+  },
+  {
+   "venue": "Wonder Ballroom",
+   "title": "**Moved To Roseland Theater** Frost Children",
+   "date": "2026-12-06",
+   "time": "",
+   "url": "https://wonderballroom.com/event/moved-to-roseland-theater-frost-children/wonder-ballroom/portland-oregon/",
+   "type": "concert"
+  },
+  {
+   "venue": "McMenamins Edgefield",
+   "title": "The Nightcap Before Christmas Pop-up Bars",
+   "date": "2026-12-06",
+   "time": "",
+   "url": "https://www.mcmenamins.com/events/280429-the-nightcap-before-christmas-pop-up-bars",
+   "type": "concert"
+  },
+  {
+   "venue": "The Hangar at Oaks Park",
+   "title": "Rose City Juniors Home Teams Champs",
+   "date": "2026-12-06",
+   "time": "11:00",
+   "url": "https://www.rollerderbytickets.com/events/176068091/rose-city-juniors-home-teams-champs",
+   "type": "sports"
+  },
+  {
+   "venue": "Mississippi Studios",
+   "title": "School of Rock Vancouver - Fall 2026 Mid-Season Showcase",
+   "date": "2026-12-06",
+   "time": "11:30",
+   "url": "https://www.etix.com/ticket/p/39161074/school-of-rock-vancouver-fall-2026-midseason-showcase-portland-mississippi-studios",
+   "type": "concert"
+  },
+  {
+   "venue": "Keller Auditorium",
+   "title": "Oregon Ballet w/ George Balanchine's The Nutcracker",
+   "date": "2026-12-06",
+   "time": "14:00:00",
+   "url": "https://www.portland5.com/keller-auditorium",
+   "type": "arts"
+  },
+  {
+   "venue": "Keller Auditorium",
+   "title": "George Balanchine's The Nutcracker w/ Oregon Ballet Theatre Orchestra",
+   "date": "2026-12-06",
+   "time": "14:00:00",
+   "url": "https://www.portland5.com/keller-auditorium",
+   "type": "arts"
+  },
+  {
+   "venue": "Arlene Schnitzer Concert Hall",
+   "title": "Oregon Symphony presents Gospel Christmas",
+   "date": "2026-12-06",
+   "time": "16:00:00",
+   "url": "https://www.portland5.com",
+   "type": "concert"
+  },
+  {
+   "venue": "Hawthorne Theatre",
+   "title": "Emo Orchestra with The Spill Canvas – An Evening of Emo",
+   "date": "2026-12-06",
+   "time": "19:00",
+   "url": "https://hawthornetheatre.com/event/emo-orchestra-with-the-spill-canvas-an-evening-of-emo/hawthorne-theatre/portland-oregon/",
+   "type": "concert"
+  },
+  {
+   "venue": "McMenamins Edgefield",
+   "title": "Tracy Kim",
+   "date": "2026-12-06",
+   "time": "19:00",
+   "url": "https://www.mcmenamins.com/events/279755-tracy-kim",
+   "type": "concert"
+  },
+  {
+   "venue": "Veterans Memorial Coliseum",
+   "title": "The Wolf's Nice Christmas Show",
+   "date": "2026-12-06",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/the-wolfs-nice-christmas-show-portland-oregon-12-06-2026/event/0F0064FE8730621E",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-04T23:24:50.057Z",
+    "from": 53.75
+   }
+  },
+  {
+   "venue": "Star Theater",
+   "title": "Piano Queen",
+   "date": "2026-12-06",
+   "time": "19:00:00",
+   "url": "https://www.ticketweb.com/event/piano-queen-star-theater-tickets/14887033",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-06T00:08:32.909Z",
+    "from": 18.03
+   }
+  },
+  {
+   "venue": "Crystal Ballroom",
+   "title": "Buffalo Traffic Jam",
+   "date": "2026-12-06",
+   "time": "20:00",
+   "url": "https://www.crystalballroompdx.com/events/279126-buffalo-traffic-jam/",
+   "type": "concert"
+  },
+  {
+   "venue": "Wonder Ballroom",
+   "title": "**Moved To Roseland Theater** Frost Children",
+   "date": "2026-12-06",
+   "time": "20:00",
+   "url": "https://wonderballroom.com/event/moved-to-roseland-theater-frost-children/wonder-ballroom/portland-oregon/",
+   "type": "concert"
+  },
+  {
+   "venue": "Mississippi Studios",
+   "title": "Wishy - Nature's Pill Tour",
+   "date": "2026-12-06",
+   "time": "20:00",
+   "url": "https://www.etix.com/ticket/p/52582032/wishy-natures-pill-tour-portland-mississippi-studios",
+   "type": "concert"
+  },
+  {
+   "venue": "Polaris Hall",
+   "title": "WHY?",
+   "date": "2026-12-06",
+   "time": "20:00",
+   "url": "https://www.etix.com/ticket/p/38655516",
+   "type": "concert"
+  },
+  {
+   "venue": "Roseland Theater",
+   "title": "Frost Children w/ Kuru",
+   "date": "2026-12-06",
+   "time": "20:00:00",
+   "url": "http://roselandpdx.com/",
+   "type": "concert"
+  },
+  {
+   "venue": "Revolution Hall",
+   "title": "Choir! Choir! Choir!",
+   "date": "2026-12-06",
+   "time": "20:00:00",
+   "url": "https://www.revolutionhall.com/",
+   "type": "concert"
+  },
+  {
+   "venue": "Aladdin Theater",
+   "title": "Pete Yorn solo acoustic - 25th Anniversary of musicforthemorningafter",
+   "date": "2026-12-06",
+   "time": "20:00:00",
+   "url": "https://www.aladdin-theater.com/",
+   "type": "concert"
   }
  ]
 }
