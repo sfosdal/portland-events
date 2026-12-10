@@ -5671,6 +5671,78 @@
    "time": "20:00:00",
    "url": "https://www.revolutionhall.com/",
    "type": "concert"
+  },
+  {
+   "venue": "Wonder Ballroom",
+   "title": "Spike and the Gimme Gimmes",
+   "date": "2026-12-09",
+   "time": "",
+   "url": "https://wonderballroom.com/event/spike-and-the-gimme-gimmes/wonder-ballroom/portland-oregon/",
+   "type": "concert"
+  },
+  {
+   "venue": "McMenamins Edgefield",
+   "title": "The Nightcap Before Christmas Pop-up Bars",
+   "date": "2026-12-09",
+   "time": "",
+   "url": "https://www.mcmenamins.com/events/280444-the-nightcap-before-christmas-pop-up-bars",
+   "type": "concert"
+  },
+  {
+   "venue": "Hawthorne Theatre",
+   "title": "Suicide Silence: Reminders Of Hell Tour",
+   "date": "2026-12-09",
+   "time": "19:00",
+   "url": "https://hawthornetheatre.com/event/suicide-silence-reminders-of-hell-tour/hawthorne-theatre/portland-oregon/",
+   "type": "concert"
+  },
+  {
+   "venue": "McMenamins Edgefield",
+   "title": "Westfall's Winery Wednesday",
+   "date": "2026-12-09",
+   "time": "19:00",
+   "url": "https://www.mcmenamins.com/events/279758-westfalls-winery-wednesday",
+   "type": "concert"
+  },
+  {
+   "venue": "Arlene Schnitzer Concert Hall",
+   "title": "Oregon Symphony presents Merry-achi Christmas with Mariachi Sol de Mexico de Jose Hernandez",
+   "date": "2026-12-09",
+   "time": "19:30:00",
+   "url": "https://www.portland5.com",
+   "type": "concert"
+  },
+  {
+   "venue": "Crystal Ballroom",
+   "title": "Spike and the Gimme Gimmes",
+   "date": "2026-12-09",
+   "time": "20:00",
+   "url": "https://www.crystalballroompdx.com/events/278878-spike-and-the-gimme-gimmes/",
+   "type": "concert"
+  },
+  {
+   "venue": "Wonder Ballroom",
+   "title": "Spike and the Gimme Gimmes",
+   "date": "2026-12-09",
+   "time": "20:00",
+   "url": "https://wonderballroom.com/event/spike-and-the-gimme-gimmes/wonder-ballroom/portland-oregon/",
+   "type": "concert"
+  },
+  {
+   "venue": "Mississippi Studios",
+   "title": "Local Love Letter #31: Mary Eliza & Pillow Spiders",
+   "date": "2026-12-09",
+   "time": "20:00",
+   "url": "https://www.etix.com/ticket/p/47377019/local-love-letter-31mary-eliza-pillow-spiders-portland-mississippi-studios",
+   "type": "concert"
+  },
+  {
+   "venue": "Polaris Hall",
+   "title": "Bryan Andrews",
+   "date": "2026-12-09",
+   "time": "20:00",
+   "url": "https://www.etix.com/ticket/p/70407603",
+   "type": "concert"
   }
  ]
 }
