@@ -5743,6 +5743,91 @@
    "time": "20:00",
    "url": "https://www.etix.com/ticket/p/70407603",
    "type": "concert"
+  },
+  {
+   "venue": "McMenamins Edgefield",
+   "title": "The Nightcap Before Christmas Pop-up Bars",
+   "date": "2026-12-10",
+   "time": "",
+   "url": "https://www.mcmenamins.com/events/280428-the-nightcap-before-christmas-pop-up-bars",
+   "type": "concert"
+  },
+  {
+   "venue": "Crystal Ballroom",
+   "title": "Angine De Poitrine",
+   "date": "2026-12-10",
+   "time": "18:30",
+   "url": "https://www.crystalballroompdx.com/events/277005-angine-de-poitrine/",
+   "type": "concert"
+  },
+  {
+   "venue": "Polaris Hall",
+   "title": "The Duke Of Cello",
+   "date": "2026-12-10",
+   "time": "19:00",
+   "url": "https://www.etix.com/ticket/p/82870240",
+   "type": "concert"
+  },
+  {
+   "venue": "McMenamins Edgefield",
+   "title": "Sonny Hess",
+   "date": "2026-12-10",
+   "time": "19:00",
+   "url": "https://www.mcmenamins.com/events/279759-sonny-hess",
+   "type": "concert"
+  },
+  {
+   "venue": "Revolution Hall",
+   "title": "Luke Burbank w/ Pattie Gonia",
+   "date": "2026-12-10",
+   "time": "19:30:00",
+   "url": "https://www.revolutionhall.com/",
+   "type": "arts"
+  },
+  {
+   "venue": "Mississippi Studios",
+   "title": "Nori Reed: Nori Is Present LIVE at Mississippi Studios",
+   "date": "2026-12-10",
+   "time": "20:00",
+   "url": "https://www.etix.com/ticket/p/95870738/nori-reednori-is-present-live-at-mississippi-studios-portland-mississippi-studios",
+   "type": "concert"
+  },
+  {
+   "venue": "ilani",
+   "title": "Mannheim Steamroller Christmas",
+   "date": "2026-12-10",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/mannheim-steamroller-christmas-ridgefield-washington-12-10-2026/event/0F0064E8A7546B6A",
+   "type": "concert",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-10T00:37:55.077Z",
+    "from": 79.9
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Star Theater",
+   "title": "MISSIO: Love & Heartbreak Tour  w/ Ryan Oakes, Wrung",
+   "date": "2026-12-10",
+   "time": "20:30:00",
+   "url": "https://www.ticketweb.com/event/missio-love-heartbreak-tour-star-theater-tickets/15027083",
+   "type": "concert"
+  },
+  {
+   "venue": "Star Theater",
+   "title": "MISSIO: Love & Heartbreak Tour with Ryan Oakes & Wrung",
+   "date": "2026-12-10",
+   "time": "20:30:00",
+   "url": "https://www.ticketweb.com/event/missio-love-heartbreak-tour-star-theater-tickets/15026823",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-10T00:08:55.897Z",
+    "from": 28.3
+   }
   }
  ]
 }
