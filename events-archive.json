@@ -5916,6 +5916,170 @@
    "time": "21:00",
    "url": "https://www.etix.com/ticket/p/93180478/sold-outwilli-carlisle-the-universal-bubba-tour-portland-mississippi-studios",
    "type": "concert"
+  },
+  {
+   "venue": "McMenamins Edgefield",
+   "title": "The Nightcap Before Christmas Pop-up Bars",
+   "date": "2026-12-12",
+   "time": "",
+   "url": "https://www.mcmenamins.com/events/280426-the-nightcap-before-christmas-pop-up-bars",
+   "type": "concert"
+  },
+  {
+   "venue": "Arlene Schnitzer Concert Hall",
+   "title": "Holiday Pops Spectacular",
+   "date": "2026-12-12",
+   "time": "",
+   "url": "https://www.portland5.com/event/holiday-pops-spectacular",
+   "type": "arts"
+  },
+  {
+   "venue": "Keller Auditorium",
+   "title": "Oregon Ballet w/ George Balanchine's The Nutcracker",
+   "date": "2026-12-12",
+   "time": "14:00:00",
+   "url": "https://www.portland5.com/keller-auditorium",
+   "type": "arts"
+  },
+  {
+   "venue": "Keller Auditorium",
+   "title": "George Balanchine's The Nutcracker w/ Oregon Ballet Theatre Orchestra",
+   "date": "2026-12-12",
+   "time": "14:00:00",
+   "url": "https://www.portland5.com/keller-auditorium",
+   "type": "arts"
+  },
+  {
+   "venue": "Arlene Schnitzer Concert Hall",
+   "title": "Oregon Symphony presents Holiday Pops Spectacular",
+   "date": "2026-12-12",
+   "time": "14:00:00",
+   "url": "https://www.portland5.com",
+   "type": "concert"
+  },
+  {
+   "venue": "Veterans Memorial Coliseum",
+   "title": "Portland Winterhawks vs Calgary Hitmen",
+   "date": "2026-12-12",
+   "time": "18:00:00",
+   "url": "https://www.ticketmaster.com/portland-winterhawks-vs-calgary-hitmen-portland-oregon-12-12-2026/event/0F0064FB99107388",
+   "type": "sports"
+  },
+  {
+   "venue": "Hawthorne Theatre",
+   "title": "Eyes Set To Kill",
+   "date": "2026-12-12",
+   "time": "19:00",
+   "url": "https://hawthornetheatre.com/event/eyes-set-to-kill/hawthorne-theatre/portland-oregon/",
+   "type": "concert"
+  },
+  {
+   "venue": "McMenamins Edgefield",
+   "title": "Second Saturday Irish Night",
+   "date": "2026-12-12",
+   "time": "19:00",
+   "url": "https://www.mcmenamins.com/events/279761-second-saturday-irish-night",
+   "type": "concert"
+  },
+  {
+   "venue": "Moda Center",
+   "title": "Portland Trail Blazers vs. Atlanta Hawks",
+   "date": "2026-12-12",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/portland-trail-blazers-vs-atlanta-hawks-portland-oregon-12-12-2026/event/0F0065049CF98F0F",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "KUNP 16",
+     "BlazerVision"
+    ]
+   },
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-10T02:00:20.108Z",
+    "from": 19
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Roseland Theater",
+   "title": "Rumble At The Roseland",
+   "date": "2026-12-12",
+   "time": "19:00:00",
+   "url": "https://roselandpdx.com/events/",
+   "type": "sports"
+  },
+  {
+   "venue": "Siren Theater",
+   "title": "The Siren Theater's Best Christmas Ever!",
+   "date": "2026-12-12",
+   "time": "19:30",
+   "url": "https://www.merctickets.com/events/189445852/sold-out-the-siren-theater-s-best-christmas-ever",
+   "soldOut": true,
+   "type": "arts"
+  },
+  {
+   "venue": "Keller Auditorium",
+   "title": "Oregon Ballet w/ George Balanchine's The Nutcracker",
+   "date": "2026-12-12",
+   "time": "19:30:00",
+   "url": "https://www.portland5.com/keller-auditorium",
+   "type": "arts"
+  },
+  {
+   "venue": "Keller Auditorium",
+   "title": "George Balanchine's The Nutcracker w/ Oregon Ballet Theatre Orchestra",
+   "date": "2026-12-12",
+   "time": "19:30:00",
+   "url": "https://www.portland5.com/keller-auditorium",
+   "type": "arts"
+  },
+  {
+   "venue": "Arlene Schnitzer Concert Hall",
+   "title": "Oregon Symphony presents Holiday Pops Spectacular",
+   "date": "2026-12-12",
+   "time": "19:30:00",
+   "url": "https://www.portland5.com",
+   "type": "concert"
+  },
+  {
+   "venue": "Polaris Hall",
+   "title": "Robber Robber",
+   "date": "2026-12-12",
+   "time": "20:00",
+   "url": "https://www.etix.com/ticket/p/71876197",
+   "type": "concert"
+  },
+  {
+   "venue": "Revolution Hall",
+   "title": "The Pineapple Thief",
+   "date": "2026-12-12",
+   "time": "20:00:00",
+   "url": "https://www.etix.com/ticket/p/49936209/the-pineapple-thief-portland-revolution-hall",
+   "type": "concert"
+  },
+  {
+   "venue": "Star Theater",
+   "title": "Genevieve Artadi featuring Louis Cole and Chiquita Magic",
+   "date": "2026-12-12",
+   "time": "20:00:00",
+   "url": "https://www.ticketweb.com/event/genevieve-artadi-featuring-louis-cole-star-theater-tickets/15020753",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-12T17:16:00.308Z",
+    "from": 40.66
+   }
+  },
+  {
+   "venue": "Mississippi Studios",
+   "title": "Sold Out: OK Not OK (Radiohead tribute) plays The Bends Live!",
+   "date": "2026-12-12",
+   "time": "21:00",
+   "url": "https://www.etix.com/ticket/p/32694648/sold-outok-not-ok-radiohead-tributeplays-the-bends-live-portland-mississippi-studios",
+   "type": "concert"
   }
  ]
 }
