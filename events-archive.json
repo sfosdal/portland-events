@@ -6080,6 +6080,93 @@
    "time": "21:00",
    "url": "https://www.etix.com/ticket/p/32694648/sold-outok-not-ok-radiohead-tributeplays-the-bends-live-portland-mississippi-studios",
    "type": "concert"
+  },
+  {
+   "venue": "Keller Auditorium",
+   "title": "Oregon Ballet w/ George Balanchine's The Nutcracker",
+   "date": "2026-12-13",
+   "time": "14:00:00",
+   "url": "https://www.portland5.com/keller-auditorium",
+   "type": "arts"
+  },
+  {
+   "venue": "Keller Auditorium",
+   "title": "George Balanchine's The Nutcracker w/ Oregon Ballet Theatre Orchestra",
+   "date": "2026-12-13",
+   "time": "14:00:00",
+   "url": "https://www.portland5.com/keller-auditorium",
+   "type": "arts"
+  },
+  {
+   "venue": "Arlene Schnitzer Concert Hall",
+   "title": "Oregon Symphony presents Holiday Pops Spectacular",
+   "date": "2026-12-13",
+   "time": "14:00:00",
+   "url": "https://www.portland5.com",
+   "type": "concert"
+  },
+  {
+   "venue": "Veterans Memorial Coliseum",
+   "title": "Portland Winterhawks vs Seattle Thunderbirds",
+   "date": "2026-12-13",
+   "time": "16:00:00",
+   "url": "https://www.ticketmaster.com/portland-winterhawks-vs-seattle-thunderbirds-portland-oregon-12-13-2026/event/0F0064FB99167398",
+   "type": "sports",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-10T02:14:49.732Z",
+    "from": 58.25
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "McMenamins Edgefield",
+   "title": "Lewi Longmire",
+   "date": "2026-12-13",
+   "time": "19:00",
+   "url": "https://www.mcmenamins.com/events/279762-lewi-longmire",
+   "type": "concert"
+  },
+  {
+   "venue": "Hawthorne Theatre",
+   "title": "Save Ferris: Happy Skalidays Tour",
+   "date": "2026-12-13",
+   "time": "19:30",
+   "url": "https://hawthornetheatre.com/event/save-ferris-happy-skalidays-tour/hawthorne-theatre/portland-oregon/",
+   "type": "concert"
+  },
+  {
+   "venue": "Siren Theater",
+   "title": "The Siren Theater's Best Christmas Ever!",
+   "date": "2026-12-13",
+   "time": "19:30",
+   "url": "https://www.merctickets.com/events/189445771/the-siren-theaters-best-christmas-ever",
+   "type": "arts"
+  },
+  {
+   "venue": "Crystal Ballroom",
+   "title": "Young the Giant",
+   "date": "2026-12-13",
+   "time": "20:00",
+   "url": "https://www.crystalballroompdx.com/events/279128-young-the-giant/",
+   "type": "concert"
+  },
+  {
+   "venue": "Mississippi Studios",
+   "title": "ML Johnson (Release Show)",
+   "date": "2026-12-13",
+   "time": "20:00",
+   "url": "https://www.etix.com/ticket/p/48776452/ml-johnson-release-show-portland-mississippi-studios",
+   "type": "concert"
+  },
+  {
+   "venue": "Polaris Hall",
+   "title": "Ruby Haunt",
+   "date": "2026-12-13",
+   "time": "20:00",
+   "url": "https://www.etix.com/ticket/p/42616781",
+   "type": "concert"
   }
  ]
 }
