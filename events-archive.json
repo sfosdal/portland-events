@@ -6167,6 +6167,30 @@
    "time": "20:00",
    "url": "https://www.etix.com/ticket/p/42616781",
    "type": "concert"
+  },
+  {
+   "venue": "McMenamins Edgefield",
+   "title": "The Nightcap Before Christmas Pop-up Bars",
+   "date": "2026-12-14",
+   "time": "",
+   "url": "https://www.mcmenamins.com/events/280437-the-nightcap-before-christmas-pop-up-bars",
+   "type": "concert"
+  },
+  {
+   "venue": "McMenamins Edgefield",
+   "title": "Robert Meade",
+   "date": "2026-12-14",
+   "time": "19:00",
+   "url": "https://www.mcmenamins.com/events/279763-robert-meade",
+   "type": "concert"
+  },
+  {
+   "venue": "Polaris Hall",
+   "title": "Graham Hunt / 9Million",
+   "date": "2026-12-14",
+   "time": "20:00",
+   "url": "https://www.etix.com/ticket/p/44720856",
+   "type": "concert"
   }
  ]
 }
