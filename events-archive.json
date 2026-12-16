@@ -6191,6 +6191,74 @@
    "time": "20:00",
    "url": "https://www.etix.com/ticket/p/44720856",
    "type": "concert"
+  },
+  {
+   "venue": "Alberta Rose Theatre",
+   "title": "Rizo & Making Movies",
+   "date": "2026-12-15",
+   "time": "",
+   "url": "https://albertarosetheatre.com/event/rizo-making-movies/alberta-rose-theatre/portland-oregon/",
+   "type": "concert"
+  },
+  {
+   "venue": "McMenamins Edgefield",
+   "title": "The Nightcap Before Christmas Pop-up Bars",
+   "date": "2026-12-15",
+   "time": "",
+   "url": "https://www.mcmenamins.com/events/280446-the-nightcap-before-christmas-pop-up-bars",
+   "type": "concert"
+  },
+  {
+   "venue": "McMenamins Edgefield",
+   "title": "F Thacher Carter",
+   "date": "2026-12-15",
+   "time": "19:00",
+   "url": "https://www.mcmenamins.com/events/279764-f-thacher-carter",
+   "type": "concert"
+  },
+  {
+   "venue": "Mississippi Studios",
+   "title": "Sold Out: Swervedriver raise at 35",
+   "date": "2026-12-15",
+   "time": "20:00",
+   "url": "https://www.etix.com/ticket/p/74993592/sold-outswervedriver-raise-at-35-portland-mississippi-studios",
+   "type": "concert"
+  },
+  {
+   "venue": "Alberta Rose Theatre",
+   "title": "Rizo & Making Movies",
+   "date": "2026-12-15",
+   "time": "20:00",
+   "url": "https://albertarosetheatre.com/event/rizo-making-movies/alberta-rose-theatre/portland-oregon/",
+   "type": "concert"
+  },
+  {
+   "venue": "Moda Center",
+   "title": "Portland Trail Blazers vs. Denver Nuggets",
+   "date": "2026-12-15",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/portland-trail-blazers-vs-denver-nuggets-portland-oregon-12-15-2026/event/0F0065049CFE8F14",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "NBC"
+    ]
+   },
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-15T07:13:34.141Z",
+    "from": 17
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Revolution Hall",
+   "title": "Criminal Presents: Don't Worry with Phoebe Judge",
+   "date": "2026-12-15",
+   "time": "20:00:00",
+   "url": "https://www.etix.com/ticket/p/30185800/criminalpresentsan-evening-with-phoebe-judge-portland-revolution-hall",
+   "type": "arts"
   }
  ]
 }
