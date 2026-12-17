@@ -6259,6 +6259,54 @@
    "time": "20:00:00",
    "url": "https://www.etix.com/ticket/p/30185800/criminalpresentsan-evening-with-phoebe-judge-portland-revolution-hall",
    "type": "arts"
+  },
+  {
+   "venue": "Alberta Rose Theatre",
+   "title": "Peter Rowan Sam Grisman Duo: A Special Evening of Songs & Stories",
+   "date": "2026-12-16",
+   "time": "",
+   "url": "https://albertarosetheatre.com/event/peter-rowan-sam-grisman-duo-a-special-evening-of-songs-stories/alberta-rose-theatre/portland-oregon/",
+   "type": "concert"
+  },
+  {
+   "venue": "McMenamins Edgefield",
+   "title": "The Nightcap Before Christmas Pop-up Bars",
+   "date": "2026-12-16",
+   "time": "",
+   "url": "https://www.mcmenamins.com/events/280443-the-nightcap-before-christmas-pop-up-bars",
+   "type": "concert"
+  },
+  {
+   "venue": "Mississippi Studios",
+   "title": "45th Parallel Holiday Variety Show II",
+   "date": "2026-12-16",
+   "time": "19:00",
+   "url": "https://www.etix.com/ticket/p/66697949/45th-parallel-holiday-variety-show-ii-portland-mississippi-studios",
+   "type": "concert"
+  },
+  {
+   "venue": "McMenamins Edgefield",
+   "title": "Andrew & Courtney's Mystery Box",
+   "date": "2026-12-16",
+   "time": "19:00",
+   "url": "https://www.mcmenamins.com/events/279765-andrew-courtneys-mystery-box",
+   "type": "concert"
+  },
+  {
+   "venue": "Alberta Rose Theatre",
+   "title": "Peter Rowan Sam Grisman Duo: A Special Evening of Songs & Stories",
+   "date": "2026-12-16",
+   "time": "19:30",
+   "url": "https://albertarosetheatre.com/event/peter-rowan-sam-grisman-duo-a-special-evening-of-songs-stories/alberta-rose-theatre/portland-oregon/",
+   "type": "concert"
+  },
+  {
+   "venue": "Crystal Ballroom",
+   "title": "almost monday",
+   "date": "2026-12-16",
+   "time": "20:00",
+   "url": "https://www.crystalballroompdx.com/events/279129-almost-monday/",
+   "type": "concert"
   }
  ]
 }
