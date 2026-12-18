@@ -6307,6 +6307,70 @@
    "time": "20:00",
    "url": "https://www.crystalballroompdx.com/events/279129-almost-monday/",
    "type": "concert"
+  },
+  {
+   "venue": "McMenamins Edgefield",
+   "title": "The Nightcap Before Christmas Pop-up Bars",
+   "date": "2026-12-17",
+   "time": "",
+   "url": "https://www.mcmenamins.com/events/280424-the-nightcap-before-christmas-pop-up-bars",
+   "type": "concert"
+  },
+  {
+   "venue": "Polaris Hall",
+   "title": "Home For The Holidays",
+   "date": "2026-12-17",
+   "time": "19:00",
+   "url": "https://www.etix.com/ticket/p/87684712",
+   "type": "concert"
+  },
+  {
+   "venue": "McMenamins Edgefield",
+   "title": "The Old Yellers",
+   "date": "2026-12-17",
+   "time": "19:00",
+   "url": "https://www.mcmenamins.com/events/279766-the-old-yellers",
+   "type": "concert"
+  },
+  {
+   "venue": "Newmark Theatre",
+   "title": "Dusty Slay: The Neighborhood Guy",
+   "date": "2026-12-17",
+   "time": "19:00",
+   "url": "https://www.portland5.com/event/dusty-slay-neighborhood-guy",
+   "type": "arts"
+  },
+  {
+   "venue": "Roseland Theater",
+   "title": "Honey Revenge w/ Dead Poet Society",
+   "date": "2026-12-17",
+   "time": "19:00:00",
+   "url": "http://roselandpdx.com/",
+   "type": "concert"
+  },
+  {
+   "venue": "Arlene Schnitzer Concert Hall",
+   "title": "The Jinkx & DeLa Holiday Show",
+   "date": "2026-12-17",
+   "time": "19:30",
+   "url": "https://www.portland5.com/event/jinkx-dela-holiday-show",
+   "type": "arts"
+  },
+  {
+   "venue": "Mississippi Studios",
+   "title": "Portland Songwriters Guild: Holiday Hits Vol. 5",
+   "date": "2026-12-17",
+   "time": "20:00",
+   "url": "https://www.etix.com/ticket/p/41737560/portland-songwriters-guildholiday-hits-vol5-portland-mississippi-studios",
+   "type": "concert"
+  },
+  {
+   "venue": "Hawthorne Theatre",
+   "title": "Eelke Kleijn",
+   "date": "2026-12-17",
+   "time": "20:00:00",
+   "url": "http://hawthornetheatre.com/",
+   "type": "concert"
   }
  ]
 }
