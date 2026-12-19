@@ -6371,6 +6371,108 @@
    "time": "20:00:00",
    "url": "http://hawthornetheatre.com/",
    "type": "concert"
+  },
+  {
+   "venue": "Alberta Rose Theatre",
+   "title": "Booklover’s Burlesque – Holiday Edition",
+   "date": "2026-12-18",
+   "time": "",
+   "url": "https://albertarosetheatre.com/event/booklovers-burlesque-holiday-edition/alberta-rose-theatre/portland-oregon/",
+   "type": "concert"
+  },
+  {
+   "venue": "McMenamins Edgefield",
+   "title": "The Nightcap Before Christmas Pop-up Bars",
+   "date": "2026-12-18",
+   "time": "",
+   "url": "https://www.mcmenamins.com/events/280423-the-nightcap-before-christmas-pop-up-bars",
+   "type": "concert"
+  },
+  {
+   "venue": "Alberta Rose Theatre",
+   "title": "Booklover’s Burlesque – Holiday Edition",
+   "date": "2026-12-18",
+   "time": "19:00",
+   "url": "https://albertarosetheatre.com/event/booklovers-burlesque-holiday-edition/alberta-rose-theatre/portland-oregon/",
+   "type": "concert"
+  },
+  {
+   "venue": "McMenamins Edgefield",
+   "title": "Dickens Carolers",
+   "date": "2026-12-18",
+   "time": "19:00",
+   "url": "https://www.mcmenamins.com/events/279144-dickens-carolers",
+   "type": "concert"
+  },
+  {
+   "venue": "McMenamins Edgefield",
+   "title": "County Line",
+   "date": "2026-12-18",
+   "time": "19:00",
+   "url": "https://www.mcmenamins.com/events/279767-county-line",
+   "type": "concert"
+  },
+  {
+   "venue": "McMenamins Edgefield",
+   "title": "The Magic of Ukrainian Christmas: Carols, Traditions & Folk Songs with Inna Kovtun",
+   "date": "2026-12-18",
+   "time": "19:00",
+   "url": "https://www.mcmenamins.com/events/280036-the-magic-of-ukrainian-christmas-carols-traditions-folk-songs-with-inna-kovtun",
+   "type": "concert"
+  },
+  {
+   "venue": "Veterans Memorial Coliseum",
+   "title": "Portland Winterhawks vs Tri-City Americans",
+   "date": "2026-12-18",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/portland-winterhawks-vs-tricity-americans-portland-oregon-12-18-2026/event/0F0064FB991E73A3",
+   "type": "sports",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-15T08:05:56.506Z",
+    "from": 39.61
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Siren Theater",
+   "title": "The Siren Theater's Best Christmas Ever!",
+   "date": "2026-12-18",
+   "time": "19:30",
+   "url": "https://www.merctickets.com/events/189445851/sold-out-the-siren-theater-s-best-christmas-ever",
+   "soldOut": true,
+   "type": "arts"
+  },
+  {
+   "venue": "Mississippi Studios",
+   "title": "Nasalrod (7-Inch Release)",
+   "date": "2026-12-18",
+   "time": "20:00",
+   "url": "https://www.etix.com/ticket/p/82138674/nasalrod-7inch-release-portland-mississippi-studios",
+   "type": "concert"
+  },
+  {
+   "venue": "Hawthorne Theatre",
+   "title": "Taylor Fest *Rescheduled Date*",
+   "date": "2026-12-18",
+   "time": "21:00",
+   "url": "https://hawthornetheatre.com/event/taylor-fest-rescheduled-date/hawthorne-theatre/portland-oregon/",
+   "type": "concert"
+  },
+  {
+   "venue": "Star Theater",
+   "title": "TWIRL",
+   "date": "2026-12-18",
+   "time": "21:00:00",
+   "url": "https://www.ticketweb.com/event/twirl-star-theater-tickets/15105273",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-15T06:42:00.409Z",
+    "from": 23.15
+   }
   }
  ]
 }
